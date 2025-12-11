@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jalen Zhang - 探索者与信徒</title>
+    <style>
+        /* 引入了类克苏鲁神话/神秘学的字体风格 */
+        @import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Noto+Sans+SC:wght@300;700&display=swap');
+
+        /* 基础样式 */
+        body {
+            font-family: 'Noto Sans SC', sans-serif; /* 中文内容使用现代字体 */
+            background-color: #121212; /* 深黑色背景 */
+            color: #E0E0E0; /* 浅灰色文字 */
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+        }
+
+        /* 容器 */
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        /* 头部/英雄区 */
+        header {
+            background-color: #1A1A1A; /* 略浅的深黑 */
+            padding: 60px 20px;
+            text-align: center;
+            border-bottom: 3px solid #6A05AD; /* 克苏鲁主题的深紫色强调线 */
+        }
+
+        header h1 {
+            font-family: 'Cinzel', serif; /* 英文/标题使用神秘古典字体 */
+            font-size: 3.5em;
+            color: #FFD700; /* 金色 */
+            margin-bottom: 10px;
+        }
+
+        header p {
+            font-style: italic;
+            color: #B0B0B0;
+        }
+
+        /* 内容分区样式 */
+        .section {
+            padding: 40px 0;
+            border-bottom: 1px solid #333;
+        }
+
+        .section h2 {
+            font-family: 'Cinzel', serif;
+            font-size: 2em;
+            color: #6A05AD; /* 深紫色标题 */
+            text-align: center;
+            margin-bottom: 30px;
+            text-transform: uppercase;
+        }
+
+        .grid {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            justify-content: center;
+        }
+
+        /* 兴趣爱好卡片 */
+        .card {
+            background-color: #1A1A1A;
+            border: 1px solid #333;
+            border-radius: 8px;
+            padding: 20px;
+            width: calc(33% - 20px); /* 三列布局 */
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.4);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(106, 5, 173, 0.5); /* 鼠标悬停时的深紫色发光效果 */
+        }
+
+        .card h3 {
+            color: #FFD700; /* 金色子标题 */
+            margin-top: 0;
+            text-align: center;
+        }
+
+        /* 个人信息列表 */
+        .profile-list {
+            list-style: none;
+            padding: 0;
+            text-align: center;
+        }
+
+        .profile-list li {
+            margin-bottom: 10px;
+            font-size: 1.1em;
+        }
+
+        .profile-list li strong {
+            color: #6A05AD;
+            display: inline-block;
+            min-width: 100px;
+            text-align: right;
+            margin-right: 10px;
+        }
+
+        /* 页脚 */
+        footer {
+            text-align: center;
+            padding: 20px;
+            background-color: #0D0D0D;
+            color: #555;
+            font-size: 0.9em;
+            margin-top: 40px;
+        }
+
+        /* 响应式调整 */
+        @media (max-width: 768px) {
+            .card {
+                width: calc(50% - 20px); /* 移动端两列布局 */
+            }
+        }
+
+        @media (max-width: 480px) {
+            .card {
+                width: 100%; /* 超小屏幕单列布局 */
+            }
+            header h1 {
+                font-size: 2.5em;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <h1>Jalen Zhang</h1>
+            <p>探索深渊之秘，跨越星辰大海的信徒与追梦人</p>
+        </div>
+    </header>
+
+    <div class="container">
+
+        <section class="section" id="profile">
+            <h2>个人档案 / Profile</h2>
+            <ul class="profile-list">
+                <li><strong>姓名 Name:</strong> Jalen Zhang</li>
+                <li><strong>出生日期 Birthday:</strong> 2012年01月15日 (摩羯座)</li>
+                <li><strong>籍贯 Birthplace:</strong> 中国 杭州 (Hangzhou, China)</li>
+                <li><strong>角色 Role:</strong> Web Explorer / Dreamer</li>
+            </ul>
+        </section>
+
+        <section class="section" id="interests">
+            <h2>我的世界 / My Realms</h2>
+            <div class="grid">
+                
+                <div class="card">
+                    <h3>🌌 克苏鲁神话 Cthulhu Mythos</h3>
+                    <p>对洛夫克拉夫特笔下超越人类理解的宇宙恐怖 (Cosmic Horror) 抱有深刻的信仰和兴趣。信仰古神，探寻被禁锢的知识，Ph'nglui mglw'nafh Cthulhu R'lyeh wgah'nagl fhtagn。</p>
+                </div>
+
+                <div class="card">
+                    <h3>✈️ 航空研究 Aviation Studies</h3>
+                    <p>迷恋于人类挑战极限、征服天空的壮举。无论是经典客机、军用战斗机，还是未来的载人航天器，都热衷于研究其设计原理与历史。</p>
+                </div>
+                
+                <div class="card">
+                    <h3>⚽ 足球 Football</h3>
+                    <p>球场上的激情追逐者。享受团队配合和个人技术的瞬间爆发。是足球运动的坚定支持者与参与者，最爱为支持的队伍呐喊助威。</p>
+                </div>
+                
+                <div class="card" style="width: calc(50% - 20px);">
+                    <h3>🎧 音乐 Music</h3>
+                    <p>主要的精神食粮是嘻哈 (Hip-Hop) 和 Emo Rap。沉迷于歌词中的韵律、故事和情感的深度表达。音乐是链接现实与幻想的桥梁。</p>
+                </div>
+
+                <div class="card" style="width: calc(50% - 20px);">
+                    <h3>🇲🇦 摩洛哥 Morocco</h3>
+                    <p>对这个北非国家充满向往。钟爱其撒哈拉的异域风情、马拉喀什的迷人色彩、以及卡萨布兰卡的浪漫故事。期待一次穿越卡斯巴的旅程。</p>
+                </div>
+
+            </div>
+        </section>
+
+        <section class="section" id="quote">
+            <h2>宣言 / Mantra</h2>
+            <blockquote style="text-align: center; font-size: 1.2em; border-left: 5px solid #FFD700; padding-left: 20px; margin: 20px auto; max-width: 600px; font-style: italic;">
+                "并非所有探究黑暗的人，都会陷入其中；那些不曾踏入黑暗的人，却终将被其吞噬。"
+                <br>
+                <cite style="display: block; margin-top: 10px; color: #B0B0B0;">—— Jalen Zhang</cite>
+            </blockquote>
+        </section>
+
+    </div>
+
+    <footer>
+        <p>&copy; 2025 Jalen Zhang. All Rights Reserved. | Designed with Cthulhu inspiration.</p>
+    </footer>
+
+</body>
+</html>
